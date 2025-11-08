@@ -1,0 +1,114 @@
+[
+    {
+        "name": "uji final",
+        "score": 380,
+        "level": 8,
+        "theme": "hutan",
+        "snake_type": "ular_hutan",
+        "timestamp": 1762504487.584451
+    },
+    {
+        "name": "d",
+        "score": 145,
+        "level": 3,
+        "theme": "gurun",
+        "snake_type": "ular_gurun",
+        "timestamp": 1762503209.2917495
+    },
+    {
+        "name": "g",
+        "score": 90,
+        "level": 2,
+        "theme": "hutan",
+        "snake_type": "ular_hutan",
+        "timestamp": 1762503373.7855394
+    },
+    {
+        "name": "uji 1",
+        "score": 20,
+        "level": 1,
+        "theme": "hutan",
+        "snake_type": "ular_hutan",
+        "timestamp": 1762496382.3290982
+    },
+    {
+        "name": "uji final",
+        "score": 20,
+        "level": 1,
+        "theme": "hutan",
+        "snake_type": "ular_hutan",
+        "timestamp": 1762504409.1049972
+    },
+    {
+        "name": "uji final",
+        "score": 15,
+        "level": 1,
+        "theme": "hutan",
+        "snake_type": "ular_hutan",
+        "timestamp": 1762504396.0141058
+    },
+    {
+        "name": "a",
+        "score": 10,
+        "level": 1,
+        "theme": "hutan",
+        "snake_type": "ular_gurun",
+        "timestamp": 1762500935.7812312
+    },
+    {
+        "name": "uji 3",
+        "score": 5,
+        "level": 1,
+        "theme": "hutan",
+        "snake_type": "ular_hutan",
+        "timestamp": 1762498232.8528373
+    },
+    {
+        "name": "uji 4",
+        "score": 5,
+        "level": 1,
+        "theme": "hutan",
+        "snake_type": "ular_gurun",
+        "timestamp": 1762498487.1922011
+    },
+    {
+        "name": "uji 2",
+        "score": 0,
+        "level": 1,
+        "theme": "hutan",
+        "snake_type": "ular_gurun",
+        "timestamp": 1762497750.44398
+    },
+    {
+        "name": "uji 4",
+        "score": 0,
+        "level": 1,
+        "theme": "hutan",
+        "snake_type": "ular_gurun",
+        "timestamp": 1762498474.01391
+    },
+    {
+        "name": "uji 4",
+        "score": 0,
+        "level": 1,
+        "theme": "hutan",
+        "snake_type": "ular_gurun",
+        "timestamp": 1762498478.9145303
+    },
+    {
+        "name": "df",
+        "score": 0,
+        "level": 1,
+        "theme": "hutan",
+        "snake_type": "ular_hutan",
+        "timestamp": 1762502487.7994304
+    },
+    {
+        "name": "s",
+        "score": 0,
+        "level": 1,
+        "theme": "gurun",
+        "snake_type": "ular_gurun",
+        "timestamp": 1762603579.0179594
+    }
+]
